@@ -25,27 +25,27 @@ This project demonstrates a multi-step data processing pipeline built with `scik
 ## 📊 Dataset Information
 
 * **Dataset:** Ames Housing Dataset (`train.csv`)
-* **Target Variable:** `SalePrice`[cite: 2]
-* **Features:** 80 explanatory variables detailing house metrics, quality ratings, build years, and location metadata[cite: 2].
+* **Target Variable:** `SalePrice`
+* **Features:** 80 explanatory variables detailing house metrics, quality ratings, build years, and location metadata
 
 ---
 
 ## 🛠️ Pipeline Details
 
 1. **Train-Test Split:** `80/20` split (`random_state=2`) to prevent data leakage during feature processing[cite: 2].
-2. **Feature Separation:** Distinction between continuous numerical variables, ordinal variables, and nominal categories[cite: 2].
+2. **Feature Separation:** Distinction between continuous numerical variables, ordinal variables, and nominal categories.
 3. **Distribution & Outlier Capping:** IQR and Z-score based clipping on skewed/normal continuous features[cite: 2].
 4. **Transformations & Scaling:**
-   - Log transformation (`np.log1p`) applied to left/right skewed variables[cite: 2].
-   - `MinMaxScaler` applied before k-NN operations to prevent distance bias across varying scales[cite: 2].
-5. **Model Training:** `LinearRegression` evaluated on transformed holdout test data[cite: 2].
+   - Log transformation (`np.log1p`) applied to left/right skewed variables.
+   - `MinMaxScaler` applied before k-NN operations to prevent distance bias across varying scales.
+5. **Model Training:** `LinearRegression` evaluated on transformed holdout test data.
 
 ---
 
 ## 📈 Baseline Results
 
-* **RMSE (Root Mean Squared Error):** `~33,131.99`[cite: 2]
-* **$R^2$ Score:** `~0.834` (83.4% variance explained)[cite: 2]
+* **RMSE (Root Mean Squared Error):** `~33,131.99`
+* **$R^2$ Score:** `~0.834` (83.4% variance explained)
 
 ---
 
